@@ -97,7 +97,7 @@ Now, there is something important that I must point out here. In almost all case
 |---|---|---|---|
 | `pwd` | /home/me | displays the current working directory. | ... |
 | `ls` | Desktop  Documents  Music  Pictures  Public  Templates  Videos |  Lists directory contents. | ... |
-| `cd Documents ` | ... | Changes directory. | cd /usr/bin |
+| `cd /Documents ` | ... | Changes directory. | cd /usr/bin |
 | `cd` | ... | Changes the working directory to your home directory.. | ... |
 | `cd .` | ... | The "." symbol refers to working directory |  cd ./bin |
 | `cd ..` | /home/me | Changes the working directory to the previous working directory. | ... |
