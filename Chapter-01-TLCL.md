@@ -1,5 +1,5 @@
 # Chapter 01 What Is The Shell
-## !!If you're here to review linux commands and you're already familiar with Linux, jump to Table 1.
+## !! If you're here to review linux commands and you're already familiar with Linux, jump to Table 1.
 
 ## 1.1 What is the shell
 When we speak of the command line, we are really referring to the shell.
