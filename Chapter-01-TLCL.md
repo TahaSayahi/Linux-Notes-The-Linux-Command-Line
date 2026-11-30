@@ -35,7 +35,7 @@ There is a mechanism built into the X Window System (the underlying engine that 
 If you highlight some text by holding down the left mouse button and dragging the mouse over it (or double clicking on a word), it is copied into a buffer maintained by X.
 Pressing the middle mouse button will cause the text to be pasted at the cursor location. Try it.
 
-# TABLE 1
+# &#11088;TABLE 1
 | Commands | Result | Description | Example |
 |---|---|---|---|
 | `date` | Thu Oct 25 13:51:54 EDT 2026 | Displays the current time and date. | ... |
