@@ -37,22 +37,11 @@ Pressing the middle mouse button will cause the text to be pasted at the cursor 
 
 # TABLE 1
 | Commands | Result | Description | Example |
-|---|---|---|---|total       used       free     shared    buffers     cached
-Mem:    513712     503976       9736          0       5312     122916-/+ buffers/cache: 375748     137964
-Swap:  1052248     104712     947536
+|---|---|---|---|
 | `date` | Thu Oct 25 13:51:54 EDT 2026 | Displays the current time and date. | ... |
-| `cal` | October 2007
-Su Mo Tu We Th Fr Sa
-    1  2  3  4  5  6
- 7  8  9 10 11 12 13
-14 15 16 17 18 19 20
-21 22 23 24 25 26 27
-28 29 30 31 | Displays a calendar of the current month. | ... |
-| `df` | Filesystem           1K-blocks      Used Available Use% Mounted on
-/dev/sda2             15115452   5012392   9949716  34% /
-/dev/sda5             59631908  26545424  30008432  47% /home
-/dev/sda1               147764     17370    122765  13% /boot |The current amount of free space on your disk drives. | ... |
-| `free` |  |Likewise, to display the amount of free memory | ...|
+| `cal` | October 2007 Su Mo Tu We Th Fr Sa1  2  3  4  5  6... | Displays a calendar of the current month. | ... |
+| `df` | Filesystem 1K-blocks Used Available Use% Mounted on /dev/sda2  15115452   5012392   9949716  34% / /dev/sda5  59631908...| The current amount of free space on your disk drives... | ... |
+| `free` | total used free shared buffers cached Mem: 513712 503976 9736 0 5312 122916-/+... | Likewise, to display the amount of free memory | ... |
 | `exit` | ... | We can end a terminal session by either closing the terminal emulator window, or by entering the exit command | ... |
 
 ## End of chapter 01
