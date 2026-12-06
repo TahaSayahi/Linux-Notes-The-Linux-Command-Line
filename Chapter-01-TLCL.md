@@ -1,40 +1,5 @@
 # Chapter 01 What Is The Shell
 > ### !! If you're already familiar with Linux or prefer a quick reference guide skip the explanations and jump straight to (TABLE)s. I also recommend you to do not skip the starred (&#11088;) sections. 
-
-## 1.1 What is the shell
-When we speak of the command line, we are really referring to the shell.
-The shell is a program that takes keyboard commands and passes them to the operating system to carry out.
-Almost all Linux distributions supply a shell program from the GNU Project called bash.
-The name “bash” is an acronym for “Bourne Again SHell”, a reference to the fact bash is an enhanced replacement for sh, the original Unix shell program written by 
-Steve Bourne.
-
-## 1.2 Your First Keystrokes
-So let's get started. Launch the terminal emulator! Once it comes up, we should see some
-thing like this:
-```.bash
-*[me@linuxbox ~]$
-```
-This is called a shell prompt.  it will usually include your username@machinename, and a dollar sign. depending on your distribution.
-If the last character of the prompt is a pound sign (“#”) rather than a dollar sign, the terminal session has superuser privileges.
-This means either we are logged in as the root user or we selected a terminal emulator that provides superuser (administrative) privileges.
-Enter some gibberish at the prompt like so:
-```.bash
-*[me@linuxbox ~]$ kaekfjaeifj
-```
-bash: kaekfjaeifj: command not found
-Since this command makes no sense, the shell will tell us so and give us another chance.
-
-## 1.3 Command History
-If we press the up-arrow key, we will see that the previous command “kaekfjaeifj” reappears after the prompt.
-This is called command history. Most Linux distributions remember the last 500 commands by default.
-Press the down-arrow key and the previous command disappears.
-
-## 1.4 A Few Words About Mice And Focus
-While the shell is all about the keyboard, you can also use a mouse with your terminal emulator.
-There is a mechanism built into the X Window System (the underlying engine that makes the GUI go) that supports a quick copy and paste technique.
-If you highlight some text by holding down the left mouse button and dragging the mouse over it (or double clicking on a word), it is copied into a buffer maintained by X.
-Pressing the middle mouse button will cause the text to be pasted at the cursor location. Try it.
-
 # &#11088;TABLE 1
 | Commands | Result | Description | Example |
 |---|---|---|---|
