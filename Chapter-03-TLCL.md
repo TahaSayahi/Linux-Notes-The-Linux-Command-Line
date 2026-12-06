@@ -36,13 +36,20 @@ meaning of this is discussed in Chapter 9 – Permissions.
 ```bash
 -rw-r--r-- 1 root root 3576296 2007-04-03 11:05 Experience ubuntu.ogg
 ```
-**1**: File's number of hard links. See the discussion of links 
-later in this chapter.
+**1**: File's number of hard links. See the discussion of linkslater in this chapter.
+
 **root**: The username of the file's owner.
+
 **root**: The name of the group which owns the file.
+
 **32059**: Size of the file in bytes.
+
 **2007-04-03 11:05**: Date and time of the file's last modification.
+
 **oo-cd-cover.odf**: Name of the file.
 
 &#11088;***Remember the copy and paste trick!***: If you are using a mouse, you can double 
 click on a filename to copy it and middle click to paste it into commands.
+
+## End of chapter 03
+Thanks for reading if you found these notes helpful, don't forget to start this repository! Also feel free to connect with me on Linkedin using the link in my profile.
