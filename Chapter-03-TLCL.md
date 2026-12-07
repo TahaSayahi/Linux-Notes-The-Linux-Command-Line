@@ -6,7 +6,6 @@
 | `ls /Directory`<br> | Besides the current working directory, we can specify the directory to list | <br>```ls /usr``` | ``` bin  games    kerberos  libexec  sbin src etc  include  lib       local    share  tmp``` |
 | `ls -l` | By adding “-l” to the command, we changed the output to the long format. it will reveal more details. | ```ls -l```<br> or <br>```ls -l /usr``` | ```total 56 drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Desktop drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Documents drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Music drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Pictures drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Public drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Templates drwxrwxr-x 2 me me 4096 2007-10-26 17:20 Videos``` |
 | `ls -lt` |  the “l” option to produce long format output, and the “t” option to sort the result by the file's modification time. | ```ls -lt /usr/bin```<br> or <br>```ls -lt /Documents``` | ... |
-| `ls -lt --reverse`<br> | We'll add the long option “--reverse” to reverse the order of the sort: | ```ls -l --reverse```<br> or <br>```ls -lt --reverse /Documents``` | ... |
 | `ls -a` | Lists all files, even hidden files, that begin with a period | <br>```ls -la /usr``` | ... |
 | `ls -A` |  Like the -a option above except it does not list . (current directory) and .. (parent directory). | ```ls /usr/bin``` | ... |
 | `ls -d` | Ordinarily, if a directory is specified, ls will list the contents of the directory, not the directory itself. | ```ls -ld``` | ... |
@@ -18,8 +17,6 @@
 | `ls -lrshtd`| You can use all of them together too. | ```ls -lhd``` | ... |
 | `file` | to determine a file's type. | <br>```file picture.jpg``` | ```picture.jpg: JPEG image data, JFIF standard 1.01``` |
 | `less` | Viewing File Contents With less. The less command is a program to view text files. | ```less myfile.pdf``` | ```HEY Welcome to linux``` |
-| `ls -S` | Sort results by file size. | ```ls -lS``` | ... |
-| `ls -t` | Sort by modification time. | ```ls -lt``` | ... |
 ### ***Note that command options, like filenames in Linux, are case-sensitive.***
 # 3.1 A Longer Look At Long Format and its meanings
 ```bash
