@@ -14,7 +14,7 @@
 | `ls -r` | Display the results in reverse order. Normally, ls displays its results in ascending alphabetical order. | ```ls -lr``` | ... |
 | `ls -S` | Sort results by file size. | ```ls -lS``` | ... |
 | `ls -t` | Sort by modification time. | ```ls -lt``` | ... |
-| `ls -lrshtd`| You can use all of them together too. | ```ls -lhd``` | ... |
+| `ls -ldSh`| You can use all of them together too. | ```ls -lhd``` | ... |
 | `file` | to determine a file's type. | <br>```file picture.jpg``` | ```picture.jpg: JPEG image data, JFIF standard 1.01``` |
 | `less` | Viewing File Contents With less. The less command is a program to view text files. | ```less myfile.pdf``` | ```HEY Welcome to linux``` |
 ### ***Note that command options, like filenames in Linux, are case-sensitive.***
