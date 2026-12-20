@@ -28,7 +28,10 @@ filenames. Here are some examples of patterns and what they match:***
 | `[[:upper:]]*` | Any file beginning with an uppercase letter. |
 | `[![:digit:]]*` |  Any file not beginning with a numeral. |
 | `*[[:lower:]123]` | Any file ending with a lowercase letter or the numerals “1”, “2”, or “3” |
-
+### Wildcards Work In The GUI Too
+***Wildcards are especially valuable not only because they are used so frequently on the command line, but are also supported by some graphical file managers.
+● In Nautilus (the file manager for GNOME), you can select files using the Edit/Select Pattern menu item. Just enter a file selection pattern with wild cards and the files in the currently viewed directory will be highlighted for selection.
+● In some versions of Dolphin and Konqueror (the file managers for KDE), you can enter wildcards directly on the location bar. For example, if you want to see all the files starting with a lowercase “u” in the /usr/bin directory, enter “/usr/bin/u*” in the location bar and it will display the result.***
 
 
 
